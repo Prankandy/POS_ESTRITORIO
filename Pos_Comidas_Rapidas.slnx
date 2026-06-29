@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Pos.Data/Pos.Data.csproj" />
+  <Project Path="Pos.Domain/Pos.Domain.csproj" />
+  <Project Path="Pos.Services/Pos.Services.csproj" />
+  <Project Path="Pos_Comidas_Rapidas/Pos_Comidas_Rapidas.csproj" />
+</Solution>
